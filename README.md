@@ -4,7 +4,7 @@ Shared Go packages for The Study Group services.
 
 | Package | What it does | Used by |
 |---|---|---|
-| `authkit` | Checks login tokens issued by TSG-ERP (Ed25519/EdDSA) with the public keys at the ERP's `/.well-known/jwks.json`. Holds no secrets. | TSG-Prep, TSG-Learn |
+| `authkit` | Checks login tokens issued by TSG-ERP (Ed25519/EdDSA) with the public keys at the ERP's `/.well-known/jwks.json`. Holds no secrets. | TSG-Exam, TSG-Learn |
 
 ```go
 import "github.com/TheStudyGroupLtd/tsg-go-kit/authkit"

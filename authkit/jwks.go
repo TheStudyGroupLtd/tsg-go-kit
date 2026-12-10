@@ -4,7 +4,7 @@
 // /.well-known/jwks.json. This service fetches them from AUTH_JWKS_URL, so it
 // can check a token but can never make one.
 //
-// Used by TSG-Prep (exam) and TSG-Learn (LMS).
+// Used by TSG-Exam (exam) and TSG-Learn (LMS).
 package authkit
 
 import (
